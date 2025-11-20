@@ -1,0 +1,7 @@
+.vscode
+chroma*/
+venv
+.env
+*.pkl
+__pycache__
+*.pdf
